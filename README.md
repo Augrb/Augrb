@@ -1,5 +1,7 @@
-## Hi there 👋
+## Willkommen auf meinem Repository! 👋
 
+Ich heiße Kai-Uwe Hackel-Liedtke und Junior Softwareentwickler frisch aus meinem Studium raus.
+Dieses Repository dient als Sammelort für meine persönlichen Hobby-Projekte, die ich für mich oder Freunde & Familie bearbeite.
 <!--
 **Augrb/Augrb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
