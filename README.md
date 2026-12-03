@@ -1,7 +1,10 @@
 ## Willkommen auf meinem Repository! 👋
 
-Ich heiße Kai-Uwe Hackel-Liedtke und Junior Softwareentwickler frisch aus meinem Studium raus.
+Ich heiße Kai-Uwe Hackel-Liedtke und bin frisch aus meinem Studium heraus.
 Dieses Repository dient als Sammelort für meine persönlichen Hobby-Projekte, die ich für mich oder Freunde & Familie bearbeite.
+
+Hauptsächlich arbeite ich für die Spieleentwicklung mit Godot und dem GDScript sowie Kotlin für die Entwicklung von Android Apps.
+Berührungspunkte und Hobby-Projekte sind aber auch schon mittels Pygame, C++, C# und Java entstanden.
 <!--
 **Augrb/Augrb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
