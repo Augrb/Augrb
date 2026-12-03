@@ -5,6 +5,9 @@ Dieses Repository dient als Sammelort für meine persönlichen Hobby-Projekte, d
 
 Hauptsächlich arbeite ich für die Spieleentwicklung mit Godot und dem GDScript sowie Kotlin für die Entwicklung von Android Apps.
 Berührungspunkte und Hobby-Projekte sind aber auch schon mittels Pygame, C++, C# und Java entstanden.
+
+Mein neuestes und bisher größtes Projekt ist: https://github.com/Augrb/TimeTracking
+Eine Android App zur Arbeitszeiterfassung und zum Erlernen von Kotlin.
 <!--
 **Augrb/Augrb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
