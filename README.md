@@ -1,7 +1,7 @@
 ## Willkommen auf meinem Repository! 👋
 
-Ich heiße Kai-Uwe Hackel-Liedtke und bin frisch aus meinem Studium heraus.
-Dieses Repository dient als Sammelort für meine persönlichen Hobby-Projekte, die ich für mich oder Freunde & Familie bearbeite.
+Ich heiße Kai-Uwe Hackel-Liedtke und bin frisch aus meinem Studium der Informatik/IT-SIcherheit heraus.
+Dieses Repository dient als Sammelort für meine persönlichen Hobby-Projekte, die ich für mich oder Freunde & Familie bearbeite sowie einiger Studienprojekte.
 
 Hauptsächlich arbeite ich für die Spieleentwicklung mit Godot und dem GDScript sowie Kotlin für die Entwicklung von Android Apps.
 Berührungspunkte und Hobby-Projekte sind aber auch schon mittels Pygame, C++, C# und Java entstanden.
